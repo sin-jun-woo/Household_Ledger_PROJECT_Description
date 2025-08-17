@@ -1,0 +1,16 @@
+.expense_item__description {
+  display: flex;
+  align-items: center;
+  border: 2px solid black;
+  width: 80%;
+  margin: 20px auto;
+  font-size: 0.8rem;
+}
+
+.expense_item__description div {
+  margin: 10px 0.8rem;
+}
+
+.expense_item__description button {
+  margin-left: 1.5rem;
+}
